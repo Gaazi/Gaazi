@@ -16,7 +16,7 @@ I design and build end-to-end automation systems, full-stack web tools, and mult
 
 ### Open Source Highlight
 
-- **[`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio)** — Authored and merged [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709): *context-aware homograph pronunciation disambiguation by neighboring words (`Preceded by` / `Followed by`)*, covering the SQLite migration, regex/Unicode-safe matcher, W3C PLS namespace support, settings UI, OpenAPI/CLI contracts, 22 locales, and regression tests.
+- **[`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio)** — Authored and merged [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709) ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)): *context-aware homograph pronunciation disambiguation by neighboring words (`Preceded by` / `Followed by`)*, covering the SQLite migration, regex/Unicode-safe matcher, W3C PLS namespace support, settings UI, OpenAPI/CLI contracts, 22 locales, and regression tests.
 
 ---
 
