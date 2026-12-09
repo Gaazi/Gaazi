@@ -33,4 +33,4 @@ I design and build end-to-end automation systems, full-stack web tools, and mult
 
 ### Collaboration
 
-Interested in custom **AI workflow automation**, **voice/TTS pipelines**, **auto-publish systems**, or **full-stack backend & frontend builds**? Feel free to explore my repositories or open a discussion/issue on any project.
+Interested in custom **AI workflow automation**, **voice/TTS pipelines**, **auto-publish systems**, or **full-stack backend & frontend builds**? Feel free to reach out at [ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com) or explore my repositories and open an issue/discussion.
