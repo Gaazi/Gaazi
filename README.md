@@ -1,16 +1,19 @@
 # Hi, I'm Ubaidullah Ghazi (`@Gaazi`)
 
-**Backend & Frontend Developer · AI Workflow Automation Builder**
+**Backend & Frontend Developer · AI Voice, TTS & Workflow Automation Builder**
 
-I design and build end-to-end automation systems, full-stack web tools, and multilingual AI voice/TTS pipelines—with a particular focus on Urdu/RTL tooling and reliable, zero-CLI developer workflows.
+I design and build production-grade **AI voice/TTS pipelines**, **end-to-end automation tools**, and **full-stack web systems**—combining Python, TypeScript/React, and SQLite with reliable Urdu/RTL engineering and zero-friction workflows.
+
+> **Open for Freelance & Custom Engineering Work:** Need an AI voice/TTS system, workflow automation, or full-stack web product? Email **[ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com)** or open an issue on any repository below.
 
 ---
 
-### Open Source Release Credit — VoiceStudio `v0.6.1`
+### Official Open Source Release Credit — VoiceStudio `v0.6.1` (Released Dec 12, 2026)
 
-- **[`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio) — Official [`v0.6.1` Release](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) Contributor:** Shipped and officially credited in the [`v0.6.1` release notes](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) for authoring [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709) ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)):
-  > *"Pronunciation dictionary entries can match neighboring words with Preceded by and Followed by filters to disambiguate homographs — thanks @Gaazi! (#4709)"*
-- **Scope Delivered:** SQLite schema migration, linear ReDoS-safe Unicode contextual matcher, W3C PLS XML namespace support, React settings UI across 22 locales, OpenAPI/CLI contracts, and automated regression tests.
+- **[`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio) — [`v0.6.1` Release Notes & Contributors](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1)** (`December 12, 2026`):
+  - Officially credited in the `v0.6.1` release (`Added` & `Contributors`: `@velixio, @debpalash, @DeryFerd, @dutch2005, @Roshan-w, @Gaazi, @nklowns`) for authoring [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709) ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)):
+    > *"Pronunciation dictionary entries can match neighboring words with Preceded by and Followed by filters to disambiguate homographs — thanks @Gaazi! (#4709)"*
+  - **What I Built & Shipped:** SQLite schema migration, linear ReDoS-safe Unicode contextual matcher, W3C PLS XML namespace support, React settings UI across 22 locales, OpenAPI/CLI contracts, and full automated regression tests.
 
 ---
 
@@ -33,6 +36,6 @@ I design and build end-to-end automation systems, full-stack web tools, and mult
 
 ---
 
-### Collaboration
+### Work With Me
 
-Interested in custom **AI workflow automation**, **voice/TTS pipelines**, **auto-publish systems**, or **full-stack backend & frontend builds**? Feel free to reach out at [ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com) or explore my repositories and open an issue/discussion.
+Building an **AI voice/TTS product**, **workflow automation**, **auto-publish pipeline**, or **full-stack backend & frontend app**? Reach out directly at **[ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com)**.
