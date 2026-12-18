@@ -6,17 +6,19 @@ I design and build end-to-end automation systems, full-stack web tools, and mult
 
 ---
 
+### Open Source Release Credit — VoiceStudio `v0.6.1`
+
+- **[`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio) — Official [`v0.6.1` Release](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) Contributor:** Shipped and officially credited in the [`v0.6.1` release notes](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) for authoring [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709) ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)):
+  > *"Pronunciation dictionary entries can match neighboring words with Preceded by and Followed by filters to disambiguate homographs — thanks @Gaazi! (#4709)"*
+- **Scope Delivered:** SQLite schema migration, linear ReDoS-safe Unicode contextual matcher, W3C PLS XML namespace support, React settings UI across 22 locales, OpenAPI/CLI contracts, and automated regression tests.
+
+---
+
 ### What I Build
 
 - **AI Voice & TTS Automation:** Local voice cloning pipelines, context-aware pronunciation disambiguation (homographs & W3C PLS lexicons), automated voice recording/processing workflows, and quality-gated audio synthesis.
 - **Auto-Publish & Deployment Systems:** End-to-end automated publishing workflows, GitHub-push zero-touch deployment pipelines ([`deploy-kit`](https://github.com/Gaazi/deploy-kit)), and web caching/compression tooling ([`booster`](https://github.com/Gaazi/booster)).
 - **Backend & Frontend Engineering:** Python, TypeScript/React, Node.js, SQLite-backed modular architectures, MCP/CLI integrations, and clean RTL/Urdu web typography.
-
----
-
-### Open Source Highlight
-
-- **[`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio)** — Authored and merged [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709) ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)): *context-aware homograph pronunciation disambiguation by neighboring words (`Preceded by` / `Followed by`)*, covering the SQLite migration, regex/Unicode-safe matcher, W3C PLS namespace support, settings UI, OpenAPI/CLI contracts, 22 locales, and regression tests.
 
 ---
 
