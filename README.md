@@ -4,7 +4,7 @@
 
 I design and build production-grade **AI voice/TTS pipelines**, **end-to-end automation tools**, and **full-stack web systems**—combining Python, TypeScript/React, and SQLite with reliable Urdu/RTL engineering and zero-friction workflows.
 
-> **Open for Freelance & Custom Engineering Work:** Need an AI voice/TTS system, workflow automation, or full-stack web product? Email **[ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com)** or open an issue on any repository below.
+> **Open for Freelance & Custom Engineering Work:** Need an AI voice/TTS system, workflow automation, or full-stack web product? Email **[ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com)**, connect on **[LinkedIn](https://www.linkedin.com/in/md-ubaidullah-689109458/)**, or open an issue on any repository below.
 
 ---
 
@@ -45,4 +45,4 @@ Multiple core pronunciation features authored and merged upstream ([all commits]
 
 ### Work With Me
 
-Building an **AI voice/TTS product**, **workflow automation**, **auto-publish pipeline**, or **full-stack backend & frontend app**? Reach out directly at **[ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com)**.
+Building an **AI voice/TTS product**, **workflow automation**, **auto-publish pipeline**, or **full-stack backend & frontend app**? Reach out directly at **[ask.gaazi@gmail.com](mailto:ask.gaazi@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/md-ubaidullah-689109458/)**.
