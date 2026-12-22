@@ -10,17 +10,17 @@ I design and build production-grade **AI voice/TTS pipelines**, **end-to-end aut
 
 ### Open Source Contributions — [`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio)
 
-Multiple core pronunciation features authored and merged upstream ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)):
+Two consecutive official releases with named credits (**14 merged commits · #26 of 192 all-time contributors** · [all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)):
 
-1. **Official [`v0.6.1` Release](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) (Released Dec 12, 2026) — [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709)**
+1. **Official [`v0.6.2` Release](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) (Released Dec 22, 2026) — [PR #4727](https://github.com/debpalash/VoiceStudio/pull/4727)**
+   - **Engine-Aware CMU Phoneme Lowering & Respelling Fallback:** Lowered validated CMU ARPABET entries to inline phonemes for OmniVoice while preserving saved-respelling fallbacks on non-phoneme engines, protecting bracketed speech-control tags (`[slow]`, `[spell]`, `[pause]`), indexing dictionary overlays in `O(N)` time, and adding full API/UI/test coverage across synthesis routes and streaming.
+   - **Official Release Credit (`v0.6.2`):**
+     > *"OmniVoice speaks validated CMU ARPABET pronunciation entries as phonemes, and other engines fall back to a saved respelling, if available (#4727) — thanks @Gaazi!"*
+
+2. **Official [`v0.6.1` Release](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) (Released Dec 12, 2026) — [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709)**
    - **Context-Aware Homograph Disambiguation:** Built `Preceded by` and `Followed by` contextual matching across SQLite migration, linear ReDoS-safe Unicode matcher, W3C PLS XML namespace support, React settings UI across 22 locales, OpenAPI/CLI contracts, and regression tests.
    - **Official Release Credit (`v0.6.1`):**
      > *"Pronunciation dictionary entries can match neighboring words with Preceded by and Followed by filters to disambiguate homographs — thanks @Gaazi! (#4709)"*
-
-2. **Merged to `main` (Dec 22, 2026) — [PR #4727](https://github.com/debpalash/VoiceStudio/pull/4727) (via [PR #4909](https://github.com/debpalash/VoiceStudio/pull/4909))**
-   - **Engine-Aware CMU Phoneme Lowering & Respelling Fallback:** Lowered validated CMU ARPABET entries to inline phonemes for OmniVoice while preserving saved-respelling fallbacks on non-phoneme engines, protecting bracketed speech-control tags (`[slow]`, `[spell]`, `[pause]`), indexing dictionary overlays in `O(N)` time, and adding full API/UI/test coverage across synthesis routes and streaming.
-   - **Upstream Changelog Entry (`#4727`):**
-     > *"OmniVoice speaks validated CMU ARPABET pronunciation entries as phonemes, and other engines fall back to a saved respelling, if available (#4727) — thanks @Gaazi!"*
 
 ---
 
