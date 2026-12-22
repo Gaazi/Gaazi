@@ -8,18 +8,25 @@ I design and build production-grade **AI voice/TTS pipelines**, **end-to-end aut
 
 ---
 
-### Official Open Source Release Credit — VoiceStudio `v0.6.1` (Released Dec 12, 2026)
+### Open Source Contributions — [`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio)
 
-- **[`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio) — [`v0.6.1` Release Notes & Contributors](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1)** (`December 12, 2026`):
-  - Officially credited in the `v0.6.1` release (`Added` & `Contributors`: `@velixio, @debpalash, @DeryFerd, @dutch2005, @Roshan-w, @Gaazi, @nklowns`) for authoring [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709) ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)):
-    > *"Pronunciation dictionary entries can match neighboring words with Preceded by and Followed by filters to disambiguate homographs — thanks @Gaazi! (#4709)"*
-  - **What I Built & Shipped:** SQLite schema migration, linear ReDoS-safe Unicode contextual matcher, W3C PLS XML namespace support, React settings UI across 22 locales, OpenAPI/CLI contracts, and full automated regression tests.
+Multiple core pronunciation features authored and merged upstream ([all commits](https://github.com/debpalash/VoiceStudio/commits?author=Gaazi)):
+
+1. **Official [`v0.6.1` Release](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) (Released Dec 12, 2026) — [PR #4709](https://github.com/debpalash/VoiceStudio/pull/4709)**
+   - **Context-Aware Homograph Disambiguation:** Built `Preceded by` and `Followed by` contextual matching across SQLite migration, linear ReDoS-safe Unicode matcher, W3C PLS XML namespace support, React settings UI across 22 locales, OpenAPI/CLI contracts, and regression tests.
+   - **Official Release Credit (`v0.6.1`):**
+     > *"Pronunciation dictionary entries can match neighboring words with Preceded by and Followed by filters to disambiguate homographs — thanks @Gaazi! (#4709)"*
+
+2. **Merged to `main` (Dec 22, 2026) — [PR #4727](https://github.com/debpalash/VoiceStudio/pull/4727) (via [PR #4909](https://github.com/debpalash/VoiceStudio/pull/4909))**
+   - **Engine-Aware CMU Phoneme Lowering & Respelling Fallback:** Lowered validated CMU ARPABET entries to inline phonemes for OmniVoice while preserving saved-respelling fallbacks on non-phoneme engines, protecting bracketed speech-control tags (`[slow]`, `[spell]`, `[pause]`), indexing dictionary overlays in `O(N)` time, and adding full API/UI/test coverage across synthesis routes and streaming.
+   - **Upstream Changelog Entry (`#4727`):**
+     > *"OmniVoice speaks validated CMU ARPABET pronunciation entries as phonemes, and other engines fall back to a saved respelling, if available (#4727) — thanks @Gaazi!"*
 
 ---
 
 ### What I Build
 
-- **AI Voice & TTS Automation:** Local voice cloning pipelines, context-aware pronunciation disambiguation (homographs & W3C PLS lexicons), automated voice recording/processing workflows, and quality-gated audio synthesis.
+- **AI Voice & TTS Automation:** Local voice cloning pipelines, context-aware pronunciation disambiguation (homographs, CMU ARPABET & W3C PLS lexicons), automated voice recording/processing workflows, and quality-gated audio synthesis.
 - **Auto-Publish & Deployment Systems:** End-to-end automated publishing workflows, GitHub-push zero-touch deployment pipelines ([`deploy-kit`](https://github.com/Gaazi/deploy-kit)), and web caching/compression tooling ([`booster`](https://github.com/Gaazi/booster)).
 - **Backend & Frontend Engineering:** Python, TypeScript/React, Node.js, SQLite-backed modular architectures, MCP/CLI integrations, and clean RTL/Urdu web typography.
 
